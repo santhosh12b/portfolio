@@ -11,13 +11,11 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
-    "clsx": "^2.1.1",
     "framer-motion": "^13.1.1",
     "lucide-react": "^1.35.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "tailwind-merge": "^3.6.0",
-    "zustand": "^5.0.15"
+    "simple-icons": "^16.39.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.13.0",
