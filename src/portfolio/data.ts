@@ -4,6 +4,8 @@ import creamstackDesktop from '../assets/work/creamstack-desktop.webp';
 import creamstackMobile from '../assets/work/creamstack-mobile.webp';
 import mayonDesktop from '../assets/work/mayon-desktop.webp';
 import mayonMobile from '../assets/work/mayon-mobile.webp';
+import guberavasalDesktop from '../assets/work/guberavasal-desktop.webp';
+import gvkkDesktop from '../assets/work/gvkk-desktop.webp';
 
 export const PROFILE = {
   name: 'Santhosh G',
@@ -108,6 +110,24 @@ export const PROJECTS = [
     link: 'https://www.mayonauto.com/',
     image: mayonDesktop,
     tags: ['UI/UX', 'E-commerce', 'Visual Design'],
+  },
+  {
+    title: 'Gubera Vasal',
+    category: 'Website Design · Web Development · Real Estate',
+    description:
+      'Designed and developed a real-estate website for residential plots around Coimbatore, with layout listings filtered by region, type and budget, and a site-visit booking form.',
+    link: 'https://www.guberavasal.com/',
+    image: guberavasalDesktop,
+    tags: ['UI/UX', 'Web Development', 'Real Estate', 'Lead Generation'],
+  },
+  {
+    title: 'Gita Values for Kerala Kids',
+    category: 'Website Design · Web Development · E-learning',
+    description:
+      'Designed and developed a playful learning platform that teaches children the Bhagavad Gita through lessons, videos and quizzes in English and Malayalam, with student registration and login.',
+    link: 'https://gitavaluesforkeralakids.com/',
+    image: gvkkDesktop,
+    tags: ['UI/UX', 'Web Development', 'E-learning', 'Bilingual'],
   },
   {
     title: 'CRM & Lead Automation',

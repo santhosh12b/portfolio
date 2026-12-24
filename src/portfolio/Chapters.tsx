@@ -86,7 +86,7 @@ export function ProjectsSheet() {
       <div className="space-y-16">
         {PROJECTS.map((p, i) => (
           <Reveal key={p.title}>
-            <article className={`grid items-center gap-8 rounded-[28px] border-2 border-dashed border-ink/30 p-4 sm:p-6 md:grid-cols-2 ${i % 2 ? 'md:[&>*:first-child]:order-2' : ''}`}>
+            <article className={`grid grid-cols-1 items-center gap-8 rounded-[28px] border-2 border-dashed border-ink/30 p-4 sm:p-6 md:grid-cols-2 ${i % 2 ? 'md:[&>*:first-child]:order-2' : ''}`}>
               <div className="group relative">
                 {p.image ? <BrowserFrame src={p.image} alt={`${p.title} website`} url={p.link} /> : <CrmFlowArt />}
                 <span className="label absolute -left-2 -top-3 z-10 rounded-full bg-ink px-3 py-1 text-[10px] text-white shadow">0{i + 1}</span>
